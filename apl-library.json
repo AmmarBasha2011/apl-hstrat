@@ -1,0 +1,20 @@
+{
+  "name": "hstrat",
+  "package": "hstrat",
+  "version": "1.0.0",
+  "title": "مكتبة hstrat — مكتبة hstrat للغة APL للغة APL",
+  "description": "مكتبة hstrat للغة APL. كلمات عربية للغة APL تلف حزمة hstrat.",
+  "entry": "hstrat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hstrat"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hstrat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hstrat"
+}
